@@ -1,0 +1,1 @@
+uv run src/inference_onnx_seq9_gray_v2.py --video_path examples/beach_st_lenina_20250622_g1_005.mp4 --model_path models/VballNetV2_seq9_grayscale_320_h288_w512.onnx --output_dir output --only_csv
